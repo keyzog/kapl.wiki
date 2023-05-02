@@ -25,8 +25,6 @@ Welcome to the kapl wiki!
 | Picture | Component name, description | Need | Link |
 |:-:|-|:-:|:-:|
 | <img src="https://user-images.githubusercontent.com/7888825/153473445-170b6fae-f3a7-4b39-bb92-ec5236442523.jpg" width="73" height="73"/> | **SK6812MINI LEDs**<br/>3.5x3.5 mm | 88 | [$10.9/100](https://aliexpress.ru/item/1005002315506929.html) |
-| <img src="https://user-images.githubusercontent.com/7888825/153473447-d07f3b64-69a4-4a7e-82b1-580579f3b11a.jpg" width="73" height="73"/> | **M5 screws for tilting/tenting** | 4x30mm + 4x16mm | [$4.2/20](https://aliexpress.ru/item/32970872802.html) |
-| <img src="https://user-images.githubusercontent.com/7888825/153473448-6e0c1ac4-d049-43cb-97ad-21598bfe2c12.jpg" width="73" height="73"/> | **M5 locking nuts** | 8 | [$2/10](https://aliexpress.ru/item/32638559136.html) |
 | <img src="https://user-images.githubusercontent.com/7888825/153473451-03bef254-80a4-4c57-a1a7-c78c36b11a80.jpg" width="73" height="73"/> | **Micro USB Cable (2m)**<br/>Or any ±2m | 1 | [$3](https://aliexpress.ru/item/1005002512628778.html) |
 
 
