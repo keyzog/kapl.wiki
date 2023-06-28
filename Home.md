@@ -31,9 +31,25 @@ Welcome to the kapl wiki!
 # Build guide
 
 ## RGB LEDs
-![rgb leds pins](https://raw.githubusercontent.com/keyzog/kapl/main/images/leds_pin.jpg)
+**Warning! Only SK6812MINI LEDs!**
+
+![rgb leds pins](https://raw.githubusercontent.com/keyzog/kapl/main/images/leds_pin.png)
+
+## Addressable rgb led strip
+The board has 3 special contacts for connecting an addressable LED strip. Use 5 volt tape. Number of LEDs that can be connected 1-44
+
+![rgb leds pins](https://raw.githubusercontent.com/keyzog/kapl/main/images/leds_strip.jpg)
 
 # Cases
+## Acrylic Case
+
+| img | name |
+|:-:|-|
+| <a href="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/top.jpg" target="_blank"><img src="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/top.jpg" width="100"/></a> | The top plate universal and can be used with all bottom plates<br/>[case/dxf/top.dxf](https://github.com/keyzog/kapl/blob/main/case/dxf/top.dxf) |
+| <a href="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/bottom_withLeds_withMKcut.jpg" target="_blank"><img src="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/bottom_withLeds_withMKcut.jpg" width="100"/></a> | Bottom plate with cut for leds and Arduino and eth. components<br/>[case/dxf/bottom_withLeds_withMKcut.dxf](https://github.com/keyzog/kapl/blob/main/case/dxf/bottom_withLeds_withMKcut.dxf) |
+| <a href="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/bottom_withLeds.jpg" target="_blank"><img src="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/acrylic/bottom_withLeds.jpg" width="100"/></a> | Bottom plate with cut only for leds<br/>[case/dxf/bottom_withLeds.dxf](https://github.com/keyzog/kapl/blob/main/case/dxf/bottom_withLeds.dxf) |
+
+
 ## From PCB
 
 | img | name |
