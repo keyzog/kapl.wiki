@@ -36,7 +36,9 @@ Welcome to the kapl wiki!
 ![rgb leds pins](https://raw.githubusercontent.com/keyzog/kapl/main/images/leds_pin.png)
 
 ## Addressable rgb led strip
-The board has 3 special contacts for connecting an addressable LED strip. Use 5 volt tape. Number of LEDs that can be connected 1-44
+The board has 3 special contacts for connecting an addressable LED strip. Use 5 volt tape. Number of LEDs that can be connected 1-44. 
+
+[Work demo](https://imgur.com/gallery/QuNEziP)
 
 ![rgb leds pins](https://raw.githubusercontent.com/keyzog/kapl/main/images/leds_strip.jpg)
 
