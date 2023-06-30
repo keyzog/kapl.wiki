@@ -30,6 +30,8 @@ Welcome to the kapl wiki!
 
 # Build guide
 
+Assembling step by step: https://imgur.com/gallery/7m69tiw
+
 ## RGB LEDs
 **Warning! Only SK6812MINI LEDs!**
 
