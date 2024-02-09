@@ -1,5 +1,8 @@
 Welcome to the kapl wiki!
 
+> [!Note]
+> Detailed assembly instructions are published on my blog. https://keyzog.com/post/kapl-build-guide (RU)
+
 ![kapl](https://user-images.githubusercontent.com/7888825/153416153-cb8e2263-27bd-494c-9055-8509c6332ca2.jpg)
 
 # Bill of Materials
