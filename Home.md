@@ -68,4 +68,6 @@ The board has 3 special contacts for connecting an addressable LED strip. Use 5 
 | <a href="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/pcb/bottom.jpg" target="_blank"><img src="https://raw.githubusercontent.com/keyzog/kapl/main/images/case/pcb/bottom.jpg" width="100"/></a> | Blank botton plate<br/>[gerbers/case/bottom.zip](https://github.com/keyzog/kapl/raw/main/gerbers/case_from_pcb/bottom.zip) |
 
 # Firmware Examples
-- **ZMK firmware for nice!nano** — implemented by [LittlePlanlessFool](https://github.com/LittlePlanlessFool), featuring a setup where one half of the keyboard is used for gaming. Repository: [LittlePlanlessFool/kapl-module](https://github.com/LittlePlanlessFool/kapl-module). A great reference for adapting Kapl to work with ZMK and nice!nano.
+- **ZMK firmware for nice!nano** — implemented by [LittlePlanlessFool](https://github.com/LittlePlanlessFool), with a default keymap available in the [LittlePlanlessFool/kapl-module](https://github.com/LittlePlanlessFool/kapl-module) repository.  
+  A separate gaming keymap (used with only one half of the keyboard) can be found in their [LittlePlanlessFool/zmk-config](https://github.com/LittlePlanlessFool/zmk-config) repo.  
+  A great reference for adapting Kapl to work with ZMK and nice!nano.
